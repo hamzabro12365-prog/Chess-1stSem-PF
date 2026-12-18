@@ -4,3 +4,10 @@ I built this Chess game in C++ over 2 to 3 weeks during my first semester of Pro
 To make the game look nicer, I avoided printing single letters for the pieces. I wrote my own line drawing functions to draw shapes for every piece using block characters, along with larger pieces on the setup screen. Whenever a piece moves, the program only redraws the squares that changed, which keeps the screen smooth without flashing. It also highlights valid moves, threatened pieces, and kings in check. Behind the scenes, the code handles all standard chess rules, including castling, en passant, pawn promotion, stalemate, and checkmate, while using function pointers to keep each piece's movement logic organized.
 
 The game includes three modes: local 1v1, a custom AI I wrote myself, and Stockfish for testing. My AI checks every legal move, scores captures by piece value, gives bonus points for putting the opponent in check, and picks randomly between tied moves so games stay fresh. I also added separate save and load files for 1v1 and AI matches, plus undo and next move buttons so players can step back or replay their last turn.
+## Screenshots
+![Screenshot 1](media/screenshot1.jpg)
+![Screenshot 2](media/screenshot2.jpg)
+
+## Gameplay Videos
+- [Watch gameplay 1](media/gameplay1.mp4)
+- [Watch gameplay 2](media/gameplay2.mp4)
