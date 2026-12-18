@@ -5,8 +5,8 @@ To make the game look nicer, I avoided printing single letters for the pieces. I
 
 The game includes three modes: local 1v1, a custom AI I wrote myself, and Stockfish for testing. My AI checks every legal move, scores captures by piece value, gives bonus points for putting the opponent in check, and picks randomly between tied moves so games stay fresh. I also added separate save and load files for 1v1 and AI matches, plus undo and next move buttons so players can step back or replay their last turn.
 ## Screenshots
-![Screenshot 1](media/screenshot1.jpg)
-![Screenshot 2](media/screenshot2.jpg)
+![Screenshot 1](media/screenshot1.jpeg)
+![Screenshot 2](media/screenshot2.jpeg)
 
 ## Gameplay Videos
 - [Watch gameplay 1](media/gameplay1.mp4)
